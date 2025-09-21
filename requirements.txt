@@ -1,0 +1,34 @@
+# Core Web Framework
+streamlit>=1.28.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Machine Learning and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+
+# Additional utilities
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For enhanced image processing
+scikit-image>=0.21.0
+imageio>=2.31.0
+
+# Optional: For better video codec support
+imageio-ffmpeg>=0.4.8
+
+# Optional: For progress bars and UI enhancements
+tqdm>=4.65.0
+
+# System utilities
+psutil>=5.9.0
+
+# For handling different image formats
+opencv-contrib-python>=4.8.0
